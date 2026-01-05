@@ -1,0 +1,7 @@
+{
+  "name": "AppClone AI",
+  "description": "An AI-powered application architect that analyzes App Store links to generate comprehensive technical blueprints, feature maps, and UI component structures for rapid cloning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
